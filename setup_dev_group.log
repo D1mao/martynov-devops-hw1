@@ -1,0 +1,68 @@
+========================================
+DevOps HW1 Bash script started
+Log file: ./setup_dev_group.log
+Workdir base path: /opt/workdirs
+========================================
+
+Creating group dev if it does not exist...
+Group dev created
+
+Configuring sudo without password for dev group...
+/tmp/tmp.KDhLMKOWOT: parsed OK
+Sudoers file created: /etc/sudoers.d/dev-nopasswd
+
+Creating base directory if it does not exist...
+Base directory is ready: /opt/workdirs
+
+Searching non-system users...
+Found users:
+ - ubuntu
+ - installer
+
+Processing users...
+
+----------------------------------------
+Processing user: ubuntu
+Primary group: ubuntu
+Adding user ubuntu to dev group...
+Creating directory: /opt/workdirs/ubuntu_workdir
+Setting owner: ubuntu:ubuntu
+Setting permissions: 660
+Adding read ACL for dev group...
+Result:
+drw-rw----+ 2 ubuntu ubuntu 40 May 11 18:25 /opt/workdirs/ubuntu_workdir
+getfacl: Removing leading '/' from absolute path names
+# file: opt/workdirs/ubuntu_workdir
+# owner: ubuntu
+# group: ubuntu
+user::rw-
+group::rw-
+group:dev:r--
+mask::rw-
+other::---
+
+
+----------------------------------------
+Processing user: installer
+Primary group: installer
+Adding user installer to dev group...
+Creating directory: /opt/workdirs/installer_workdir
+Setting owner: installer:installer
+Setting permissions: 660
+Adding read ACL for dev group...
+Result:
+drw-rw----+ 2 installer installer 40 May 11 18:25 /opt/workdirs/installer_workdir
+getfacl: Removing leading '/' from absolute path names
+# file: opt/workdirs/installer_workdir
+# owner: installer
+# group: installer
+user::rw-
+group::rw-
+group:dev:r--
+mask::rw-
+other::---
+
+
+========================================
+Script completed successfully
+========================================
