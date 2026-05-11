@@ -13,7 +13,8 @@
 - Для всех созданных директорий должен быть прописан в доступ "чтение" для группы dev.
 - Весь лог должен писаться и в stdout и в файл.
 
-Execution and result checks:
+## Выполнение и проверка результата:
+```
 ubuntu@ubuntu:~/devops/martynov-devops-hw1$ sudo ./setup_dev_group.sh -d /opt/workdirs
 ========================================
 DevOps HW1 Bash script started
@@ -169,4 +170,4 @@ other::---
 ========================================
 Script completed successfully
 ========================================
-
+```
